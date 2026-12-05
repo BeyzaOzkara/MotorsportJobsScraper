@@ -173,3 +173,4 @@
 - [Software Engineer](https://www.motorsportjobs.com/en/job/software-engineer-1317) | Company: `Circuito do Sol Limitada` | Keywords: `software` | **Eligible Sponsorship: YES** | Found: 2026-11-07 15:26
 - [Intern Aero Software](https://www.motorsportjobs.com/en/job/intern-aero-software) | Company: `KCMG Europe` | Keywords: `software` | **Eligible Sponsorship: YES** | Found: 2026-11-10 16:48
 - [Senior Software Engineer](https://www.motorsportjobs.com/en/job/senior-software-engineer-796) | Company: `KCMG Europe` | Keywords: `software` | **Eligible Sponsorship: YES** | Found: 2026-11-10 16:48
+- [Senior Project Engineer (Software / Systems Integration)](https://www.motorsportjobs.com/en/job/senior-project-engineer-software-systems-integration) | Company: `Circuito do Sol Limitada` | Keywords: `software` | **Eligible Sponsorship: YES** | Found: 2026-12-05 17:46
