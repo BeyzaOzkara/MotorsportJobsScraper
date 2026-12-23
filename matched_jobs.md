@@ -175,3 +175,4 @@
 - [Senior Software Engineer](https://www.motorsportjobs.com/en/job/senior-software-engineer-796) | Company: `KCMG Europe` | Keywords: `software` | **Eligible Sponsorship: YES** | Found: 2026-11-10 16:48
 - [Senior Project Engineer (Software / Systems Integration)](https://www.motorsportjobs.com/en/job/senior-project-engineer-software-systems-integration) | Company: `Circuito do Sol Limitada` | Keywords: `software` | **Eligible Sponsorship: YES** | Found: 2026-12-05 17:46
 - [Control & Software Engineer](https://www.motorsportjobs.com/en/job/control-software-engineer) | Company: `Circuito do Sol Limitada` | Keywords: `software` | **Eligible Sponsorship: YES** | Found: 2026-12-12 02:10
+- [Senior Controls Software Engineer (F/M)](https://www.motorsportjobs.com/en/job/senior-controls-software-engineer-f-m) | Company: `Pegasus Classic Engineering` | Keywords: `software` | **Eligible Sponsorship: YES** | Found: 2026-12-23 16:19
